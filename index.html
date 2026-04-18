@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trisha Sudharshan | Information Science Engineer</title>
+  <meta name="description" content="Portfolio of Trisha Sudharshan — Information Science Engineer passionate about Computer Vision, Python, and turning ideas into working projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated background particles -->
+  <div class="bg-canvas" id="bgCanvas"></div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>TS<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active" id="nav-hero">Home</a></li>
+      <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+      <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+      <li><a href="#strengths" class="nav-link" id="nav-strengths">Strengths</a></li>
+      <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Trisha</span><br />
+        <span class="hero-subtitle-line">Sudharshan</span>
+      </h1>
+      <p class="hero-tagline">Information Science Engineer</p>
+      <p class="hero-desc">
+        Passionate about turning ideas into working projects — specializing in
+        <span class="highlight">Computer Vision</span>, full-stack thinking, and elegant code.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary" id="heroContactBtn">Get In Touch</a>
+        <a href="#skills" class="btn btn-ghost" id="heroSkillsBtn">Explore Skills</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value">8.0</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">4+</span>
+          <span class="stat-label">Languages</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">CV</span>
+          <span class="stat-label">Specialization</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-wrapper">
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-ring ring-3"></div>
+        <div class="avatar-core">
+          <span class="avatar-initials">TS</span>
+        </div>
+        <div class="floating-badge badge-python" id="badgePython">
+          <span>🐍 Python</span>
+        </div>
+        <div class="floating-badge badge-cv" id="badgeCV">
+          <span>👁️ CV</span>
+        </div>
+        <div class="floating-badge badge-java" id="badgeJava">
+          <span>☕ Java</span>
+        </div>
+        <div class="floating-badge badge-git" id="badgeGit">
+          <span>⚡ Git</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT / EDUCATION -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Background</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="section-desc">Engineering the future, one commit at a time.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card" id="aboutCard">
+          <div class="about-icon">🎓</div>
+          <h3>Education</h3>
+          <div class="edu-block">
+            <div class="edu-college">Vidya Vardhaka College of Engineering</div>
+            <div class="edu-degree">B.E. in Information Science</div>
+            <div class="edu-timeline">
+              <span class="timeline-pill">2024 – 2028</span>
+            </div>
+            <div class="cgpa-display">
+              <span class="cgpa-label">CGPA</span>
+              <span class="cgpa-value">8.0</span>
+              <div class="cgpa-bar">
+                <div class="cgpa-fill" style="width:80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-card glass-card" id="specializationCard">
+          <div class="about-icon">👁️</div>
+          <h3>Specialization</h3>
+          <p class="spec-desc">
+            Focused on <strong>Computer Vision</strong> — the cutting-edge field that enables machines to interpret and understand the visual world. From image processing to real-time object detection, I build systems that see.
+          </p>
+          <div class="spec-tags">
+            <span class="spec-tag">Image Processing</span>
+            <span class="spec-tag">Object Detection</span>
+            <span class="spec-tag">Deep Learning</span>
+            <span class="spec-tag">OpenCV</span>
+          </div>
+        </div>
+        <div class="about-card glass-card" id="philosophyCard">
+          <div class="about-icon">💡</div>
+          <h3>Philosophy</h3>
+          <p class="spec-desc">
+            I believe in <strong>bridging theory and practice</strong> — taking abstract concepts from lectures and transforming them into tangible, working solutions. Every project is an opportunity to learn, build, and grow.
+          </p>
+          <div class="spec-tags">
+            <span class="spec-tag">Build Fast</span>
+            <span class="spec-tag">Think Deep</span>
+            <span class="spec-tag">Collaborate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Toolkit</span></h2>
+        <p class="section-desc">Languages, tools, and technologies I work with.</p>
+      </div>
+      <div class="skills-categories">
+
+        <!-- Languages -->
+        <div class="skill-group" id="skillGroupLang">
+          <h3 class="skill-group-title"><span class="group-icon">💻</span> Languages</h3>
+          <div class="skills-grid">
+            <div class="skill-card" id="skillPython">
+              <div class="skill-icon">🐍</div>
+              <div class="skill-name">Python</div>
+              <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+            </div>
+            <div class="skill-card" id="skillJava">
+              <div class="skill-icon">☕</div>
+              <div class="skill-name">Java</div>
+              <div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div>
+            </div>
+            <div class="skill-card" id="skillC">
+              <div class="skill-icon">⚙️</div>
+              <div class="skill-name">C</div>
+              <div class="skill-bar"><div class="skill-progress" data-width="70%"></div></div>
+            </div>
+            <div class="skill-card" id="skillCpp">
+              <div class="skill-icon">🔷</div>
+              <div class="skill-name">C++</div>
+              <div class="skill-bar"><div class="skill-progress" data-width="65%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Web Dev -->
+        <div class="skill-group" id="skillGroupWeb">
+          <h3 class="skill-group-title"><span class="group-icon">🌐</span> Web Development</h3>
+          <div class="skills-grid">
+            <div class="skill-card" id="skillHTML">
+              <div class="skill-icon">🏗️</div>
+              <div class="skill-name">HTML</div>
+              <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Data & Tools -->
+        <div class="skill-group" id="skillGroupTools">
+          <h3 class="skill-group-title"><span class="group-icon">🛠️</span> Data & Tools</h3>
+          <div class="skills-grid">
+            <div class="skill-card" id="skillSQL">
+              <div class="skill-icon">🗄️</div>
+              <div class="skill-name">SQL</div>
+              <div class="skill-bar"><div class="skill-progress" data-width="72%"></div></div>
+            </div>
+            <div class="skill-card" id="skillGitHub">
+              <div class="skill-icon">🐙</div>
+              <div class="skill-name">GitHub</div>
+              <div class="skill-bar"><div class="skill-progress" data-width="78%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Specialization -->
+        <div class="skill-group" id="skillGroupSpec">
+          <h3 class="skill-group-title"><span class="group-icon">🔬</span> Specialization</h3>
+          <div class="skills-grid">
+            <div class="skill-card skill-card--featured" id="skillCV">
+              <div class="skill-icon">👁️</div>
+              <div class="skill-name">Computer Vision</div>
+              <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+              <span class="featured-badge">Core Focus</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STRENGTHS -->
+  <section class="section strengths-section" id="strengths">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">Professional <span class="gradient-text">Strengths</span></h2>
+        <p class="section-desc">The qualities that define how I work and grow.</p>
+      </div>
+      <div class="strengths-grid">
+        <div class="strength-card glass-card" id="strengthLeadership">
+          <div class="strength-number">01</div>
+          <div class="strength-icon-wrap">
+            <span class="strength-icon">🚀</span>
+          </div>
+          <h3>Leadership</h3>
+          <p>Guiding projects from concept to execution — taking ownership, setting direction, and inspiring teams to deliver their best work.</p>
+          <div class="strength-glow"></div>
+        </div>
+        <div class="strength-card glass-card" id="strengthComm">
+          <div class="strength-number">02</div>
+          <div class="strength-icon-wrap">
+            <span class="strength-icon">🗣️</span>
+          </div>
+          <h3>Communication</h3>
+          <p>Bridging the gap between technical ideas and clear, human-centered results — making complex concepts accessible to any audience.</p>
+          <div class="strength-glow"></div>
+        </div>
+        <div class="strength-card glass-card" id="strengthProblem">
+          <div class="strength-number">03</div>
+          <div class="strength-icon-wrap">
+            <span class="strength-icon">🧩</span>
+          </div>
+          <h3>Problem Solving</h3>
+          <p>Tackling complex coding challenges with structured logic — breaking down difficult problems into elegant, efficient solutions.</p>
+          <div class="strength-glow"></div>
+        </div>
+        <div class="strength-card glass-card" id="strengthTeam">
+          <div class="strength-number">04</div>
+          <div class="strength-icon-wrap">
+            <span class="strength-icon">🤝</span>
+          </div>
+          <h3>Teamwork</h3>
+          <p>Collaborating effectively in peer environments — sharing knowledge, lifting others up, and achieving more together than alone.</p>
+          <div class="strength-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-desc">Open to collaborations, projects, and conversations.</p>
+      </div>
+      <div class="contact-grid">
+        <a href="mailto:trishasudharshan26@gmail.com" class="contact-card glass-card" id="contactEmail" aria-label="Send email to Trisha">
+          <div class="contact-icon-wrap">
+            <span class="contact-icon">✉️</span>
+          </div>
+          <div class="contact-info">
+            <span class="contact-type">Email</span>
+            <span class="contact-value">trishasudharshan26@gmail.com</span>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-card glass-card" id="contactLinkedIn" aria-label="Visit Trisha's LinkedIn profile">
+          <div class="contact-icon-wrap linkedin">
+            <span class="contact-icon">💼</span>
+          </div>
+          <div class="contact-info">
+            <span class="contact-type">LinkedIn</span>
+            <span class="contact-value">Profile</span>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://github.com/trishasudharshan26" target="_blank" rel="noopener" class="contact-card glass-card" id="contactGitHub" aria-label="Visit Trisha's GitHub profile">
+          <div class="contact-icon-wrap github">
+            <span class="contact-icon">🐙</span>
+          </div>
+          <div class="contact-info">
+            <span class="contact-type">GitHub</span>
+            <span class="contact-value">trishasudharshan26</span>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>TS<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-text">Crafted with ❤️ by Trisha Sudharshan · 2024</p>
+        <p class="footer-sub">Information Science Engineer · VVCE</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
